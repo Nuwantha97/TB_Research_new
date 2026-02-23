@@ -1,4 +1,6 @@
 [core]
     remote = origin
 ['remote "origin"']
-    url = https://dagshub.com/Nuwantha97/TB_Research_new.s3
+    url = https://dagshub.com/Nuwantha97/TB_Research_new.dvc
+    connect_timeout = 300
+    read_timeout = 300
