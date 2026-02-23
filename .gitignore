@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# ML models
+*.pt
+*.h5
+*.ckpt
+*.pkl
+
+# Datasets
+data/
+Datasets/
+
+# Logs
+*.log
