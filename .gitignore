@@ -15,3 +15,4 @@ Datasets/
 
 # Logs
 *.log
+/Datasets
